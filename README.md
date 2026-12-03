@@ -3,9 +3,9 @@
 **Group members:** Betanya Binyam, Ryan Colavita, Heath Miller
 **Course:** DS4021: Machine Learning
 
-## Research question
-Can machine learning models predict 6-month survival among seriously ill 
-hospitalized adults using information available early in their hospital stay, 
+## Research Question
+Can machine learning models predict 6-month survival among seriously ill
+hospitalized adults using information available early in their hospital stay,
 and can they match or exceed physicians' own prognoses?
 
 ## Data
@@ -18,3 +18,34 @@ SUPPORT2 dataset from the UCI Machine Learning Repository
 
 The split is stratified on the outcome (`died_6m`, death within 180 days of
 study entry) with `random_state=42`. See `NOTEBOOKS/data_split.ipynb`.
+
+The individual modeling notebooks use a separate seed (`SEED = 1234`) for the
+cross-validation folds and model training.
+
+## Repository Contents
+
+### Section 1: Software and Platform
+- Platform: Google Colab (Linux)
+- Language: Python 3, Jupyter notebooks
+- Packages: pandas, numpy, scikit-learn, matplotlib, PyTorch
+
+### Section 2: Map of Documentation
+```
+├── README.md
+├── Data/
+│ ├── support2_train.csv # 80% training set
+│ └── support2_reporting.csv # 20% reporting set (final evaluation only)
+├── NOTEBOOKS/
+│ ├── data_split.ipynb # creates the 80/20 split
+│ └── neural_network.ipynb # Student 3: PyTorch neural network (Heath Miller)
+└── OUTPUT/
+└── cv_results_neural_network.csv # per-fold CV metrics for the neural network
+```
+
+### Section 3: Group Member Responsibilities
+
+| Group Member | Assignment | Model(s) |
+|---|---|---|
+| Ryan Colavita | Student 1 | Penalized logistic regression and Support Vector Machine |
+| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
+| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |

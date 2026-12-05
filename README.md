@@ -29,7 +29,15 @@ cross-validation folds and model training.
 - **Language:** Python 3.13, Jupyter notebooks
 - **Packages:** pandas, numpy, scikit-learn, matplotlib, PyTorch
 
-### Section 2: Map of Documentation
+### Section 2: Group Member Responsibilities
+
+| Group Member | Assignment | Model(s) |
+|---|---|---|
+| Ryan Colavita | Student 1 | Penalized logistic regression (L2 / Ridge) and Support Vector Machine (RBF kernel) |
+| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
+| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |
+
+### Section 3: Map of Documentation
 ```
 ├── README.md
 ├── final_report.pdf                            # 1–2 page final report
@@ -49,10 +57,4 @@ cross-validation folds and model training.
 ```
 
 
-### Section 3: Group Member Responsibilities
 
-| Group Member | Assignment | Model(s) |
-|---|---|---|
-| Ryan Colavita | Student 1 | Penalized logistic regression (L2 / Ridge) and Support Vector Machine (RBF kernel) |
-| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
-| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |

@@ -46,3 +46,13 @@ cross-validation folds and model training.
 └── OUTPUT/
     ├── cv_results_logistic_elasticnet.csv      # per-fold CV metrics: logistic regression (Ridge)
     ├── cv_results_svm.csv
+```
+
+
+### Section 3: Group Member Responsibilities
+
+| Group Member | Assignment | Model(s) |
+|---|---|---|
+| Ryan Colavita | Student 1 | Penalized logistic regression (L2 / Ridge) and Support Vector Machine (RBF kernel) |
+| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
+| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |

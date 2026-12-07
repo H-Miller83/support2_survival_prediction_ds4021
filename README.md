@@ -25,19 +25,12 @@ cross-validation folds and model training.
 ## Repository Contents
 
 ### Section 1: Software and Platform
-- **Platform:** Google Colab (Linux)
+- **Platform:** Google Colab
+- **Operating system:** Linux (Google Colab runtime)
 - **Language:** Python 3.13, Jupyter notebooks
-- **Packages:** pandas, numpy, scikit-learn, matplotlib, PyTorch
+- **Packages:** pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch
 
-### Section 2: Group Member Responsibilities
-
-| Group Member | Assignment | Model(s) |
-|---|---|---|
-| Ryan Colavita | Student 1 | Penalized logistic regression (L2 / Ridge) and Support Vector Machine (RBF kernel) |
-| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
-| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |
-
-### Section 3: Map of Documentation
+### Section 2: Map of Documentation
 ```
 ├── README.md
 ├── final_report.pdf                            # 1–2 page final report
@@ -53,8 +46,16 @@ cross-validation folds and model training.
 │   └── final_evaluation.ipynb                  # model comparison and final reporting-set evaluation
 └── OUTPUT/
     ├── cv_results_logistic_elasticnet.csv      # per-fold CV metrics: logistic regression (Ridge)
-    ├── cv_results_svm.csv
+    ├── cv_results_svm.csv                      # per-fold CV metrics: SVM
+    ├── cv_results_random_forest.csv            # per-fold CV metrics: Random Forest
+    ├── cv_results_gradient_boosting.csv        # per-fold CV metrics: Gradient Boosting
+    └── cv_results_neural_network.csv           # per-fold CV metrics: neural network
 ```
 
+### Section 3: Group Member Responsibilities
 
-
+| Group Member | Assignment | Model(s) |
+|---|---|---|
+| Ryan Colavita | Student 1 | Penalized logistic regression (L2 / Ridge) and Support Vector Machine (RBF kernel) |
+| Betanya Binyam | Student 2 | Bagging model (Random Forest) and boosting model (Gradient Boosting) |
+| Heath Miller | Student 3 | Neural network implemented and trained in PyTorch |
